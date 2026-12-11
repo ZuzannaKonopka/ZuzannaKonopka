@@ -49,15 +49,15 @@ I am particularly interested in **software development, system integration, API-
 
 ## 💼 Experience
 
-**Global IS Voice of the Consumer Intern — ABB**  
-*April 2026 – Present*
+**Global IS Voice of the Consumer Intern - ABB**  
+*April 2026 - Present*
 
 - Developing Python-based data processing workflows and automating repetitive tasks.
 - Working with enterprise platforms such as Snowflake, ServiceNow, and Qualtrics.
 - Supporting internal processes through data analysis and AI-assisted automation.
 
-**IT Services & Support Intern — Dassault Systèmes**  
-*August 2025 – April 2026*
+**IT Services & Support Intern - Dassault Systèmes**  
+*August 2025 - April 2026*
 
 - Diagnosed and resolved hardware, software, and network connectivity issues.
 - Supported local IT infrastructure, including servers, LAN, and virtual machines.
@@ -69,12 +69,12 @@ I am particularly interested in **software development, system integration, API-
 ## 🎓 Education
 
 **AGH University of Krakow**  
-Master's Degree – Computer Science and Intelligent Systems  
-*March 2026 – Present*
+Master's Degree - Computer Science and Intelligent Systems  
+*March 2026 - Present*
 
 **AGH University of Krakow**  
-Bachelor of Engineering – Computer Science and Intelligent Systems  
-*October 2022 – January 2026*
+Bachelor of Engineering - Computer Science and Intelligent Systems  
+*October 2022 - January 2026*
 
 ---
 
